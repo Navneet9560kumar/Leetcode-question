@@ -1,21 +1,33 @@
 class Solution {
-    public boolean matchReplacement(String s, String sub, char[][] mappings) {
-        boolean[][] canMap = new boolean[128][128];
-        for (int c = 0; c < 128; ++c) {
-            canMap[c][c] = true;
-        }
-        for (char[] m : mappings) {
-            canMap[m[0]][m[1]] = true;
+   public boolean matchReplacement(String s, String sub, char[][] mappings) {
+        int m = s.length();
+        int n = sub.length();
+
+        Map<Character, Set<Character>> mp = new HashMap<>(); //You can also use boolean[][] mp = new boolean[128][128]; where mp[from][to] =  true means mapping exists
+        for (char[] mapping : mappings) {
+            char from = mapping[0];
+            char to = mapping[1];
+
+            mp.computeIfAbsent(from, k -> new HashSet<>()).add(to);
         }
 
-        int n = s.length(), m = sub.length();
-        for (int i = 0; i <= n - m; ++i) {
-            int j = 0;
-            while (j < m && canMap[sub.charAt(j)][s.charAt(i + j)]) {
-                ++j;
+        for (int i = 0; i <= m - n; i++) {
+            boolean found = true;
+
+            for (int j = 0; j < n; j++) {
+                char c1 = sub.charAt(j);
+                char c2 = s.charAt(i + j);
+
+                if (c1 != c2 && !mp.getOrDefault(c1, Collections.emptySet()).contains(c2)) {
+                    found = false;
+                    break;
+                }
             }
-            if (j == m) return true;
+
+            if (found)
+                return true;
         }
+
         return false;
     }
 }
