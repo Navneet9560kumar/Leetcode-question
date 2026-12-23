@@ -516,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0145-binary-tree-postorder-traversal) |
 | [0155-min-stack](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0224-basic-calculator) |
+| [0232-implement-queue-using-stacks](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0234-palindrome-linked-list) |
 | [0331-verify-preorder-serialization-of-a-binary-tree](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0331-verify-preorder-serialization-of-a-binary-tree) |
 | [0394-decode-string](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0394-decode-string) |
@@ -2127,6 +2128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0232-implement-queue-using-stacks) |
 | [0649-dota2-senate](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0649-dota2-senate) |
 | [0892-shortest-subarray-with-sum-at-least-k](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0892-shortest-subarray-with-sum-at-least-k) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0950-reveal-cards-in-increasing-order) |
@@ -2420,6 +2422,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0155-min-stack) |
+| [0232-implement-queue-using-stacks](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0232-implement-queue-using-stacks) |
 | [0295-find-median-from-data-stream](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0295-find-median-from-data-stream) |
 | [0303-range-sum-query-immutable](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/0304-range-sum-query-2d-immutable) |
