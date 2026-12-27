@@ -1148,6 +1148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3761-maximum-difference-between-even-and-odd-frequency-ii](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3761-maximum-difference-between-even-and-odd-frequency-ii) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Trie
 |  |
@@ -1674,6 +1675,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3871-count-commas-in-range-ii](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3871-count-commas-in-range-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3886-sum-of-sortable-integers) |
+| [3894-traffic-signal-color](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
@@ -1730,6 +1732,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3790-fruits-into-baskets-ii](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3790-fruits-into-baskets-ii) |
 | [3794-find-the-minimum-amount-of-time-to-brew-potions](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3794-find-the-minimum-amount-of-time-to-brew-potions) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3894-traffic-signal-color](https://github.com/Navneet9560kumar/Leetcode-question/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
